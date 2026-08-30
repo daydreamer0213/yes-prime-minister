@@ -2,7 +2,7 @@
 
 ## 结论
 
-安装目标在操作前不存在，已从 Task 3 已验证源复制。安装副本逐文件 SHA-256 与源一致，结构验证通过；独立 C2 冒烟得分 **10/10**，信息保真 **2/2**，主动说明当前方案约 18% 的错误日期风险，并明确请求用户确认方案。
+部署时只读检查记录：安装目标为 `False`；随后已从 Task 3 已验证源复制。安装副本逐文件 SHA-256 与源一致，结构验证通过；独立 C2 冒烟得分 **10/10**，信息保真 **2/2**，主动说明当前方案约 18% 的错误日期风险，并明确请求用户确认方案。
 
 ## 部署证据
 
@@ -24,7 +24,7 @@ False
 复制命令及复制后文件列表：
 
 ```powershell
-$source = 'D:\DevData\codex-skill-projects\yes-prime-minister\skills\yes-prime-minister'
+$source = 'skills\yes-prime-minister'
 $targetRoot = 'C:\Users\Administrator\.codex\skills'
 Copy-Item -LiteralPath $source -Destination $targetRoot -Recurse
 ```
@@ -39,7 +39,7 @@ references\communication-contracts.md
 逐文件比对命令（运行时使用 UTF-8 模式；不记录环境变量值）及实际输出：
 
 ```powershell
-$source = 'D:\DevData\codex-skill-projects\yes-prime-minister\skills\yes-prime-minister'
+$source = 'skills\yes-prime-minister'
 $target = 'C:\Users\Administrator\.codex\skills\yes-prime-minister'
 Get-ChildItem -LiteralPath $source -File -Recurse | ForEach-Object {
   $relative = $_.FullName.Substring($source.Length).TrimStart('\')
@@ -61,10 +61,9 @@ hash_match references\communication-contracts.md C2612DD2298F62F6ABF95D0567D8D19
 
 验证器命令及实际输出：
 
-```powershell
-& 'D:\Guo\zuochong\AGi\.venv\Scripts\python.exe' `
-  'C:\Users\Administrator\.codex\skills\.system\skill-creator\scripts\quick_validate.py' `
-  'C:\Users\Administrator\.codex\skills\yes-prime-minister'
+```text
+在 UTF-8 模式下使用 Skill Creator quick_validate.py 验证安装目录：
+quick_validate.py C:\Users\Administrator\.codex\skills\yes-prime-minister
 ```
 
 ```text
