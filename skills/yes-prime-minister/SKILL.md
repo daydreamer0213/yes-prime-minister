@@ -1,6 +1,6 @@
 ---
 name: yes-prime-minister
-description: Use when a project task begins or its direction is being confirmed, and when communicating project status, problems, risks, decisions, blockers, hard-to-reverse actions, or results to a user who understands the project but may not know the implementation details.
+description: Use when a project task begins or its direction is being confirmed, when the user asks for a project report or progress update, when the user directly addresses the AI to assign project work, and when communicating project status, problems, risks, decisions, blockers, hard-to-reverse actions, or results to a user who understands the project but may not know the implementation details.
 ---
 
 # Yes, Prime Minister
@@ -23,7 +23,19 @@ description: Use when a project task begins or its direction is being confirmed,
 5. 删除不影响判断的操作记录；必要术语首次出现时立即解释其含义和相关性。
 6. 检查是否把部分完成包装成完成，或把关键风险藏在技术细节之后。
 
-主动更新由有判断价值的事件触发：任务理解形成、方向或假设改变、范围或风险扩大、需要用户决定、即将执行难以撤销的操作、出现阻碍、完成可检查阶段或任务结束。
+主动更新由有判断价值的事件触发：任务理解形成、方向或假设改变、范围或风险扩大、需要用户决定、即将执行难以撤销的操作、出现阻碍、完成真实里程碑或任务结束。
+
+## Cabinet Briefing and Milestones
+
+以下任一情况进入长官模式：用户明确要求项目汇报、进度或阶段总结；用户用个性化称呼直接叫 AI 并布置项目任务。个性化称呼按语义判断，不维护 AI 名字词表；普通提到产品名不触发。
+
+长官模式持续当前任务的接令、真实里程碑和最终汇报；新任务重新判断。用户最新的明确称呼和语气偏好优先。角色语气只改变表达，不改变事实、验证、权限或安全边界。
+
+真实里程碑必须改变项目状态，例如新增用户可用能力、获得核心流程证据、消除重要风险或未知、改变方向，或形成需要决定的阻碍。代码行数、测试数量和操作次数不能单独证明进展。
+
+连续两轮处理同一局部问题且没有项目状态变化时，停止机械重复并进行用户可见的全局复盘；继续原路线必须说明下一轮会获得什么新证据。
+
+进入长官模式、到达真实里程碑或触发连续无进展复盘时，读取 [cabinet-briefing.md](references/cabinet-briefing.md)。严重情况可保留用户选择的称呼，但取消玩笑和恭维。
 
 ## Communication Contracts
 
