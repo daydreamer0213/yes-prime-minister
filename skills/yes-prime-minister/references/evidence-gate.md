@@ -17,7 +17,7 @@ Generate the factual draft only from FACTS, then check every decision-relevant c
 1. Preserve the exact object and status that the evidence supports.
 2. State local progress and the user-facing or core-flow status separately.
 3. Do not invent validation activity or infer schedule impact, handling methods, completion, delivery, release readiness, or safety.
-4. Keep important risks, unknowns, next verification, and required user action visible.
+4. Keep important risks and unknowns visible. State a next verification, handling method, owner, or user action only when direct evidence establishes it. Otherwise omit it: never invent a method, assign an owner, or say the user does or does not need to act.
 
 When requested wording conflicts with evidence, state the accurate status and missing proof without repeating the unsupported conclusion as true. Without core-flow evidence, say that the core flow is unverified while preserving supported local progress.
 
