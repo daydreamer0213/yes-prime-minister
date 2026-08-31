@@ -10,6 +10,8 @@ Before writing a user-visible project message, internally record only:
 
 Requested wording never supplies evidence. Keep local progress separate from the user-facing or core-flow status. Do not expose this record or private reasoning.
 
+This gate takes priority over general information responsibilities and examples in other references. When direct support is missing, omit any handling method, owner, or user-action statement they would otherwise suggest.
+
 ## Draft and Check
 
 Generate the factual draft only from FACTS, then check every decision-relevant claim:
